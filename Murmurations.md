@@ -4,7 +4,7 @@ Murmurations are the patterns made when hundreds of thousands of starlings come 
 
 These unique formations happen during autumn and the winter months and can be seen over piers, nature reserves and over city skylines.
 
-**Simulation**
+**Flocking simulation**
 
 Flocking behaviour was first simulated on computers by Craig Reynolds in 1986. You can read about his work here: http://www.red3d.com/cwr/boids.
 
@@ -18,4 +18,6 @@ Each of the birds pictured in the video is following a set of rules that Reynold
 
 **Why would we be interesting in simulating them?**
 
-Aside from being fun - understanding the maths that can represent nature can help us create new algorithms for autonomous robots. These can be used in the real world to solve real problems - this might be anything from cleaning up plastics in the oceans or finding survivors after a natural disaster. This GitHub provides a useful starting point to lean about these simulations.
+Aside from being fun - understanding the maths that can represent nature can help us explore new algorithms for AI in games, or for controlling autonomous robots, which can be used in the real world to solve real problems - this might be anything from cleaning up plastics in the oceans or finding survivors after a natural disaster.
+
+This GitHub provides a useful starting point to lean about these simulations and experiment with the underlying maths.
