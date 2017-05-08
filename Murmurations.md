@@ -4,7 +4,7 @@ Murmurations are the patterns made when hundreds of thousands of starlings come 
 
 These unique formations happen during autumn and the winter months and can be seen over piers, nature reserves and in other places.
 
-I am interested in recreating this phenomena using computer graphics and you can see my attempts on the YouTube link to the right.
+I am interested in recreating this phenomena using computer graphics and you can see my attempts on [YouTube](https://www.youtube.com/watch?v=zQhEGPrINJo)
 
 I’m working toward some open source code that can be compiled in Visual Studio in github. Until then, the current simulation uses 40,000 birds and follows Reynolds rules of cohesion, alignment and separation. I use a partition tree to restrict how many neighbours are computed at any one time.
 
