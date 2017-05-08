@@ -1,7 +1,7 @@
 **Welcome to the Wiki home page for the tutorials.**
 
-The tutorials on this site are all based on the same games authoring framework. If you have come to this page looking for either another game engine, or have a particular interested in murmurations, you have come to the right place.
+The tutorials on this site are all based on the same games authoring framework. These pages might interest you, if you are looking for either a game engine you can use in your own projects, or have a particular interest in murmurations.
 
-Use the links below to find the project you are most interested in.
+Use the links below to navigate to the different sections.
 
 * [murmurations](https://github.com/GavWood/tutorials/wiki/Murmurations)
