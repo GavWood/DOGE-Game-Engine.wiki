@@ -1,5 +1,3 @@
-** This is the Wiki for the Murmurations tutorial.**
-
 **What are murmurations?**
 
 Murmurations are the patterns made when hundreds of thousands of starlings come together in huge flying masses. The birds turn the sky black as they follow their airborne neighbours in this incredible wildlife spectacle.
