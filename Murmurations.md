@@ -4,15 +4,16 @@ Murmurations are the patterns made when hundreds of thousands of starlings come 
 
 These unique formations happen during autumn and the winter months and can be seen over piers, nature reserves and in other places.
 
-I am interested in recreating this phenomena using computer graphics and you can see my attempts on [YouTube](https://www.youtube.com/watch?v=zQhEGPrINJo)
+I am interested in recreating this phenomena using computer graphics and you can see my attempts on [YouTube].(https://www.youtube.com/watch?v=zQhEGPrINJo).
 
-I’m working toward some open source code that can be compiled in Visual Studio in github. Until then, the current simulation uses 40,000 birds and follows Reynolds rules of cohesion, alignment and separation. I use a partition tree to restrict how many neighbours are computed at any one time.
+The algorithm uses Reynolds rules of cohesion, alignment and separation.
 
-The patterns in the videos linked are mostly caused by the act of predators, though I’m currently using an n4 partition to give the starlings their own local destination based on the direction of the nearest/biggest mass.
+The birds are partitioned in the space to restrict how many neighbours are factored into these rules at any one time.
+
+The patterns in the videos linked are mostly caused by the act of predators working alongside Reynold's original rules.
 
 Craig Reynolds created the first boids in 1986. Read about them here: http://www.red3d.com/cwr/boids/
 
 **Why would we be interesting in simulating them?**
 
-Aside from being fun - understanding the maths that can represent nature can help us create new algorithms for autonomous robots. These can be used in the real world to solve real problems - this might be anything from cleaning up plastics in the oceans or finding survivors after a natural disaster. When we create these simulations, it is good to have a starting point and this github is as good as place as any to start.
-
+Aside from being fun - understanding the maths that can represent nature can help us create new algorithms for autonomous robots. These can be used in the real world to solve real problems - this might be anything from cleaning up plastics in the oceans or finding survivors after a natural disaster. This GitHub provides a useful starting point to lean about these simulations.
