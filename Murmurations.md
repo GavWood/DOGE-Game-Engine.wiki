@@ -2,17 +2,19 @@
 
 Murmurations are the patterns made when hundreds of thousands of starlings come together in huge flying masses. The birds turn the sky black as they follow their airborne neighbours in this incredible wildlife spectacle.
 
-These unique formations happen during autumn and the winter months and can be seen over piers, nature reserves and in other places.
+These unique formations happen during autumn and the winter months and can be seen over piers, nature reserves and over city skylines.
 
-I am interested in recreating this phenomena using computer graphics and you can see my attempts on [YouTube].(https://www.youtube.com/watch?v=zQhEGPrINJo).
+**Simulation**
 
-The algorithm uses Reynolds rules of cohesion, alignment and separation.
+Flocking behaviour was first simulated on computers by Craig Reynolds in 1986. You can read about his work here: http://www.red3d.com/cwr/boids.
 
-The birds are partitioned in the space to restrict how many neighbours are factored into these rules at any one time.
+I am interested in recreating this phenomena and you can see my attempts on [YouTube].(https://www.youtube.com/watch?v=zQhEGPrINJo).
 
-The patterns in the videos linked are mostly caused by the act of predators working alongside Reynold's original rules.
+Each of the birds pictured in the video is following a set of rules that Reynolds suggested - those of cohesion, alignment, and separation.
 
-Craig Reynolds created the first boids in 1986. Read about them here: http://www.red3d.com/cwr/boids/
+1. Cohesion - steer to move toward the average position of local neighbours
+1. Alignment - steer towards the average heading of local neighbours
+1. Separation - steer to avoid crowding local neighbours
 
 **Why would we be interesting in simulating them?**
 
