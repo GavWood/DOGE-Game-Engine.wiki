@@ -8,7 +8,7 @@ Further details can be found in the Wiki.
 
 ## Wiki
 
-The [Wiki](https://github.com/GavWood/tutorials/wiki) includes:
+This Wiki includes:
 
 **Murmurations**
 
