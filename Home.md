@@ -1,6 +1,4 @@
-# Tutorials
-
-This GitHub project provides a set of tests/examples for the game framework.
+This GitHub project provides a set of tutorials/unit tests for the game framework.
 
 The Game Framework code itself is the MIT permissive free software license.
 Model fish asset and its textures are published under cc attribution noncommercial.
