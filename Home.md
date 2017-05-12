@@ -1,7 +1,28 @@
-**Welcome to the Wiki home page for the tutorials.**
+# Tutorials
 
-The tutorials on this site are all based on the same games authoring framework. These pages might interest you, if you are looking for either a game engine you can use in your own projects, or have a particular interest in murmurations.
+This GitHub project provides a set of tests/examples for the game framework.
 
-Use the links below to navigate to the different sections.
+The Game Framework code itself is the MIT permissive free software license.
+Model fish asset and its textures are published under cc attribution noncommercial.
+However, there are better ones elsewhere e.g. Unity Asset Store.
 
-* [murmurations](https://github.com/GavWood/tutorials/wiki/Murmurations)
+Further details can be found in the Wiki.
+
+## Wiki
+
+The [Wiki](https://github.com/GavWood/tutorials/wiki) includes:
+
+**Murmurations**
+
+
+Murmurations are the patterns made when hundreds of thousands of starlings come together in huge flying masses. This project attempts to simulate this phenomena.
+
+https://github.com/GavWood/tutorials/wiki/Murmurations
+
+
+**3D Scene**
+
+
+This demo renders a 3D scene featuring a skinned and lit model fish, particle effects and skybox.
+
+Todo: Debug rendering for frustum, bones and AABB box for both particle effects and mesh.
