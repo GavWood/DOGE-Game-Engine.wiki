@@ -19,4 +19,4 @@ https://github.com/GavWood/tutorials/wiki/Murmurations
 
 This demo renders a 3D scene featuring a skinned and lit model fish, particle effects and skybox.
 
-Todo: Debug rendering for frustum, bones and AABB box for both particle effects and mesh.
+Hit F1 for debug rendering for frustum, and model bones and AABB box.
