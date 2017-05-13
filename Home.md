@@ -11,7 +11,7 @@ This Wiki includes:
 
 Murmurations are the patterns made when hundreds of thousands of starlings come together in huge flying masses. This project attempts to simulate this phenomena.
 
-https://github.com/GavWood/tutorials/wiki/Murmurations
+[Link to the murmurations page.](https://github.com/GavWood/tutorials/wiki/Murmurations)
 
 
 **3D Scene**
