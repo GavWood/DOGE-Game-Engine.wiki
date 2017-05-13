@@ -1,1 +1,3 @@
+This 3D scene renders a fish (rigged | skinned | lit | animated ) with a particle system for bubbles.
+
 ![3D lit and skinned fish blowing bubbles](https://www.baawolf.com/img/3dscene.png)
