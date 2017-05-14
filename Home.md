@@ -9,7 +9,7 @@ This Wiki includes:
 **Game engine architecture**
 
 
-(https://github.com/GavWood/tutorials/wiki/Games-engine-architecture)[Link to game engine architecture]
+[Link to game engine architecture](https://github.com/GavWood/tutorials/wiki/Games-engine-architecture)
 
 
 **Murmurations**
