@@ -9,7 +9,7 @@ This Wiki includes:
 **Game engine architecture**
 
 
-https://github.com/GavWood/tutorials/wiki/Games-engine-architecture
+[https://github.com/GavWood/tutorials/wiki/Games-engine-architecture](Link to game engine architecture)
 
 
 **Murmurations**
@@ -27,4 +27,4 @@ This demo renders a 3D scene featuring a skinned and lit model fish, particle ef
 
 Hit F1 for debug rendering for frustum, and model bones and AABB box.
 
-https://github.com/GavWood/tutorials/wiki/3D-Scene
+[Link to 3D scene test.](https://github.com/GavWood/tutorials/wiki/3D-Scene)
