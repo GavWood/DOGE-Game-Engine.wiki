@@ -18,11 +18,11 @@ Creating a game framework with minimum of functionality that can run "as is" pro
 
 **Cross-platform**
 
-The game framework should be built with cross-platform abstraction i.e. game logic level code does should not need to address a particular platform or OS, although Apps should be aware of what platform they are running upon.
+The game framework should be built with cross-platform abstraction i.e. game logic level code does not need to address a particular platform or OS, although apps and games, should be aware of what platform they are running upon.
 
 **Minimal build times**
 
-e.g. a clean build of the basic 3D scene test and the entire game framework code can be built in around 14s on a mid-2014 Mac Book Pro running Windows 10.
+To speed up development its desirable to have quick build times e.g. a clean build of the basic 3D scene test and the entire game framework code can be built in around 14s on a mid-2014 Mac Book Pro running Windows 10.
 
 **Minimal reliance on STL**
 
