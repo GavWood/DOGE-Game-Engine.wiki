@@ -1,6 +1,6 @@
 # Goal and aims
 
-The project intended to crate a game framework that can be used for learning and experimenting with code, can be used in game jams and academic research. In doing this, the following are important:
+This project presents a game framework that can be used for learning and experimenting with code, can be used in game jams and academic research. In doing this, the following are important:
 
 **Thin Client**
 
