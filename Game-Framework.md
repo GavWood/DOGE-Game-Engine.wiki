@@ -14,7 +14,7 @@ Creating a game framework with minimum of functionality that can run "as is" pro
 1. render models (skinning, lit and animated)
 1. ability to program shaders
 1. play sound
-1. repsond to different input devices e.g. keyboard, touch, mouse and joystick
+1. respond to different input devices e.g. keyboard, touch, mouse and joystick
 
 **Cross-platform**
 
