@@ -1,8 +1,7 @@
 This GitHub presents an open source Game Framework and a set of tutorials / tests .
 
-The framework itself is published under the MIT permissive free software license.
-Model fish asset and its textures are published under cc attribution noncommercial.
-However, there are plenty elsewhere e.g. Unity Asset Store.
+The source code for the framework itself is published under the MIT permissive free software license.
+
 
 This Wiki includes:
 
@@ -23,3 +22,5 @@ This demo renders a 3D scene featuring a skinned and lit model fish, particle ef
 
 Hit F1 for debug rendering for frustum, and model bones and AABB box.
 
+Model fish asset and its textures are published under cc attribution noncommercial.
+However, there are plenty elsewhere e.g. Unity Asset Store.
