@@ -1,4 +1,4 @@
-# Goal and aims
+## Goal and aims
 
 This project presents a game framework intended for learning and experimenting with code, game jams and academic research. The following are important:
 
@@ -31,5 +31,7 @@ Underlying game framework structures nearly entirely avoid STL. This reduces com
 **Reliance on third-party libraries**
 
 The use of third party software is necessary and convenient. I have opted for smaller libraries, and those that have permissable licenses.
+
+Game engine architecture
 
 ![Game engine architecture](https://www.baawolf.com/img/gameenginearchitecture.png)
