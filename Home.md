@@ -8,7 +8,7 @@ This Wiki includes:
 [Game framework documentation](https://github.com/GavWood/tutorials/wiki/game-framework)
 
 
-Provides some documentation for the game framework. This include its aim, the best practices used in its development, as well as the structure and architecture.
+Provides some documentation for the game framework. This includes the aim, best practices used in its development, and the structure and architecture.
 
 [Murmurations](https://github.com/GavWood/tutorials/wiki/Murmurations)
 
