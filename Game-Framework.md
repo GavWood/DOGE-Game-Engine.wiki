@@ -1,12 +1,10 @@
 # Goal and aims
 
-Create a game framework that can be used for learning, game jams and academic research.
-In order to make the project more accessible the following aims are important.
+The project intended to crate a game framework that can be used for learning and experimenting with code, can be used in game jams and academic research. In doing this, the following are important:
 
 **Thin Client**
 
-Create a game framework that has the minimum of functionality and can be used in 
-i.e. out of the box, it should have basic functionality e.g.
+Creating a game framework with minimum of functionality that can run "as is" providing basic functionality including:
 
 1. create the window or instance of the program
 1. render ad-hoc vertex
