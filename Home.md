@@ -6,7 +6,7 @@ However, there are plenty elsewhere e.g. Unity Asset Store.
 
 This Wiki includes:
 
-[Game framework architecture](https://github.com/GavWood/tutorials/wiki/Games-engine-architecture)
+[Game framework documentation](https://github.com/GavWood/tutorials/wiki/game-framework)
 
 
 Provides some documentation for the game framework. This include its aim and the best practices, as well as the actual architecture.
