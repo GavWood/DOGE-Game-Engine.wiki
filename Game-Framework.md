@@ -2,9 +2,9 @@
 
 This project presents a game framework intended for
 
-learning and experimenting with code
-use in game jams
-academic research
+* 1. learning and experimenting with code
+* 1. use in game jams
+* 1. academic research
 
 ## Goals and some of the "best practices" employed
 
