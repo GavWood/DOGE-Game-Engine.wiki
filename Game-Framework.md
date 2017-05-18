@@ -26,7 +26,7 @@ To speed up development its desirable to have quick build times e.g. a clean bui
 
 **Minimal reliance on STL**
 
-Underlying game framework structures avoid use of STL. This reduces compile times, makes debugging easier, and importantly removes dynamic memory. STL can pre-allocate memory e.g. through reserve. However, these are not always used by programmers. Instead, the bespoke underlying structures e.g. BtQueue ensure that the amount of memory taken at runtime, once a program is running, stays the same.
+Underlying game framework structures nearly completed avoid STL. This reduces compile times, makes debugging easier, and importantly removes dynamic memory. STL can pre-allocate memory e.g. by using "reserve". However, these are not always used by programmers. Instead, the bespoke underlying structures e.g. BtQueue ensure that the amount of memory used at runtime stays constant. Note, there's no problem with apps using STL in the game logic implementation.
 
 **Reliance on third-party libraries**
 
