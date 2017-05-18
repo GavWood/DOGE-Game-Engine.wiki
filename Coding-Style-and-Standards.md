@@ -2,11 +2,11 @@
 
 The top folder structure of the game framework is currently organised into folders:
 
-GameFramework
-GameFramework_Documents
-GameFramework_Packer
-GameFramework_ThirdParty
-GameFramework_Tutorials
+1. GameFramework
+1. GameFramework_Documents
+1. GameFramework_Packer
+1. GameFramework_ThirdParty
+1. GameFramework_Tutorials
 
 ## File naming conventions for code
 
