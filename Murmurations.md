@@ -20,4 +20,4 @@ Each of the birds pictured in the video is following a set of rules that Reynold
 
 Aside from being fun - understanding the maths that can represent nature can help us explore new algorithms for AI in games, or for controlling autonomous robots, which can be used in the real world to solve real problems - this might be anything from cleaning up plastics in the oceans or finding survivors after a natural disaster.
 
-This GitHub provides a useful starting point to lean about these simulations and experiment with the underlying maths.
+This GitHub aims to provide a useful starting point to lean about these simulations and experiment with the underlying maths.
