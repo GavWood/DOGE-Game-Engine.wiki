@@ -11,9 +11,9 @@ Game framework thin client itself. Contains abstracted engine and platform speci
 Currently used for software license and link to third party libraries
 
 
-GameFramework_Packer
+### GameFramework_Packer
 
-Software to pack assets into archives
+Software to pack assets into archives. This reduces the build time of the main source code, because the same person rarely needs to build the source code and assets at the same time.
 
 
 ### GameFramework_ThirdParty
