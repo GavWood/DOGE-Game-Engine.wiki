@@ -7,18 +7,18 @@ In order to make the project more accessible the following aims are important.
 Create a game framework that has the minimum of functionality and can be used in 
 i.e. out of the box, it should have basic functionality e.g.
 
-create the window or instance of the program
-render ad-hoc vertex
-render textures and materials
-render sprites
-font rendering
-render models (skinning, lit and animated)
-ability to program shaders
-play sound
-repsond to different input devices e.g. keyboard, touch, mouse and joystick
+1. create the window or instance of the program
+1. render ad-hoc vertex
+1. render textures and materials
+1. render sprites
+1. font rendering
+1. render models (skinning, lit and animated)
+1. ability to program shaders
+1. play sound
+1. repsond to different input devices e.g. keyboard, touch, mouse and joystick
 
 **Cross-platform**
-The game framework should be built with cross-platform abstraction i.e. the top level 
+The game framework should be built with cross-platform abstraction i.e. game logic level code does should not need to address a particular platform or OS, although Apps should be aware of what platform they are running upon.
 
 **Minimal build times**
 e.g. a clean build of the basic 3D scene test and the entire game framework code can be built in around 14s on a mid-2014 Mac Book Pro running Windows 10.
