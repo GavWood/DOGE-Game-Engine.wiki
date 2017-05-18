@@ -23,7 +23,7 @@ Third party software libraries needed by the engine
 
 ### GameFramework_Tutorials               
 
-A set of tutorials
+A set of tutorials which also function as unit tests for the game framework
 
 ## File naming conventions for code
 
