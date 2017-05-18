@@ -1,26 +1,26 @@
 ## Aim
 
-This project presents a game framework intended for
+This project presents a game framework intended for:
 
-* learning and experimenting with code
-* use in game jams
-* academic research
+* learning and experimenting with code;
+* use in game jams;
+* academic research.
 
 ## Goals and some of the "best practices" employed
 
 **Thin Client**
 
-Creating a game framework with minimum of functionality that can run "as is" providing basic functionality including:
+Creating a game framework with minimum of functionality that can run "as is". This currently includes the ability to:
 
-1. create the window or instance of the program
-1. render ad-hoc vertex
-1. render textures and materials
-1. render sprites
-1. render fonts
-1. render models (skinning, lit and animated)
-1. ability to program shaders
-1. play sound
-1. respond to different input devices e.g. keyboard, touch, mouse and joystick
+1. Create the window or instance of the program;
+1. Render ad-hoc vertex;
+1. Render textures and materials;
+1. Render sprites;
+1. Render fonts;
+1. Render models (skinning, lit and animated);
+1. Ability to program shaders;
+1. Play sound;
+1. Respond to different input devices e.g. keyboard, touch, mouse and joystick.
 
 **Cross-platform**
 
