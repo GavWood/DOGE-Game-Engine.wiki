@@ -1,6 +1,12 @@
-## Goal and aims
+## Aim
 
-This project presents a game framework intended for learning and experimenting with code, game jams and academic research. The following are important:
+This project presents a game framework intended for
+
+learning and experimenting with code
+use in game jams
+academic research
+
+## Goals and some of the "best practices" employed
 
 **Thin Client**
 
