@@ -1,6 +1,6 @@
 This GitHub presents an open source Game Framework and a set of tutorials / tests .
 
-The source code for the framework itself is published under the MIT permissive free software license.
+The source code for the framework itself is published under the MIT software license.
 
 
 This Wiki includes:
