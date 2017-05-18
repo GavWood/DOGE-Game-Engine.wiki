@@ -4,6 +4,7 @@ The top folder structure of the game framework is currently organised into folde
 
 1. GameFramework
 1. GameFramework_Documents
+Current
 1. GameFramework_Packer
 1. GameFramework_ThirdParty
 1. GameFramework_Tutorials
