@@ -10,7 +10,7 @@ Creating a game framework with minimum of functionality that can run "as is" pro
 1. render ad-hoc vertex
 1. render textures and materials
 1. render sprites
-1. font rendering
+1. render fonts
 1. render models (skinning, lit and animated)
 1. ability to program shaders
 1. play sound
