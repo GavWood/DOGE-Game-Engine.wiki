@@ -53,7 +53,7 @@ Game frameworks should be created so that "play" is part of the making. These in
 
 * Minimal build times
 * Fast loading times
-* Support for ad-hoc vertex rendering enabling experimentation with algorithms like impostering, voxel landscapes, particle systems etc.
+* Support for ad-hoc vertex rendering e.g. if you wanted to play with particle systems
 * Support for open source model format that can be used in free modelling programs e.g. Collada. May expand to 3ds.
 * Good debug primitives which enable scenes to be easily debugging
 * Good asset management means that the programmer does not have to worry about loading assets
