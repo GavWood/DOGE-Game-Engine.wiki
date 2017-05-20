@@ -49,7 +49,7 @@ Most of the games created with this game framework load in a couple of seconds.
 
 **Playing is making**
 
-Game frameworks can be created with the idea that the ability to "play" with ideas should be maximised. These include:
+Game frameworks should be created so that "play" is part of the making. These include:
 
 * Minimal build times
 * Fast loading times
