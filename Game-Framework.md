@@ -38,7 +38,7 @@ Underlying game framework structures nearly entirely avoid STL. This reduces com
 
 The use of third party software is necessary and convenient. I have opted for smaller libraries, and those that have permissable licenses.
 
-##Loading times
+**Loading times**
 
 It is disappointing to wait for games to load and it is mostly avoidable. Keeping the code small will reduce loading times a little, but the biggest saving is organising assets efficiently and storing these in a compressed file. These archives can be loaded in a single read into memory.
 
@@ -47,7 +47,7 @@ Good organisation will ensure that the "mark up" stage is mimimal. Once loaded, 
 Most of the games created with this game framework load in a couple of seconds.
 
 
-## Playing is making
+**Playing is making**
 
 Game frameworks can be created with the idea that the ability to "play" with ideas should be maximised. These include:
 
