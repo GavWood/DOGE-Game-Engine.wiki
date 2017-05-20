@@ -5,7 +5,7 @@ The source code for the framework itself is published under the MIT software lic
 
 This Wiki includes:
 
-[Game framework documentation](https://github.com/GavWood/tutorials/wiki/Game-Framework:-Architecture)
+[Game framework documentation](https://github.com/GavWood/tutorials/wiki/Game-Framework-Architecture)
 
 
 Provides some documentation for the game framework. This includes the aim, best practices used in its development, and the structure and architecture.
