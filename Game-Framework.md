@@ -38,6 +38,28 @@ Underlying game framework structures nearly entirely avoid STL. This reduces com
 
 The use of third party software is necessary and convenient. I have opted for smaller libraries, and those that have permissable licenses.
 
+**Loading times
+
+It is disappointing to wait for games to load and it is mostly avoidable. Keeping the code small will reduce loading times a little, but the biggest saving is organising assets efficiently and storing these in a compressed file. These archives can be loaded in a single read into memory.
+
+Good organisation will ensure that the "mark up" stage is mimimal. Once loaded, all the assets need to be "marked up". This involves setting pointers to resource data, so the OpenGL and OpenAL libraries can be given that data.
+
+Most of the games created with this game framework load in a couple of seconds.
+
+
+**Playing is making
+
+Game frameworks can be created with the idea that the ability to "play" with ideas should be maximised. These include:
+
+Minimal build times
+Fast loading times
+Support for ad-hoc vertex rendering enabling experimentation with algorithms like impostering, voxel landscapes, particle systems etc.
+Support for open source model format that can be used in free modelling programs e.g. Collada. May expand to 3ds.
+Good debug primitives which enable scenes to be easily debugging
+Good asset management means that the programmer does not have to worry about loading assets
+Simple font rendering for debugging
+
 ## Game engine architecture
 
 ![Game engine architecture](https://www.baawolf.com/img/gameenginearchitecture.png)
+
