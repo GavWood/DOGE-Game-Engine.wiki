@@ -10,6 +10,6 @@ Card 4 tests peer-to-peer connectivity without a lobby or setup. It just connect
 
 Card 5 test playback of sound using multiple channels.
 
-Card 6 renders a 3D cube - using code similar to 3D-scene.
+Card 6 renders a 3D cube - using code similar to [3D-scene](https://github.com/GavWood/Game-Framework/wiki/3D-Scene).
 
 Card 7 samples the frequency and amplitude in real time.
