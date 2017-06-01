@@ -20,6 +20,6 @@ This test attempts to simulate the phenomenon of murmurations. Murmurations are 
 
 This test renders a 3D scene featuring a skinned and lit model fish, particle effects and skybox.
 
-[Card Test bed](https://github.com/GavWood/tutorials/wiki/Card-test-bed)
+[Card based games for improvised play](https://github.com/GavWood/tutorials/wiki/Card-based-games)
 
-This test renders a number of cards which each demonstrate different interactions, sensor input and rendering.
+This source code provides a starting point for creating digital card games for improvised play.
