@@ -4,7 +4,7 @@ The following apps provide tutorials and starting for creating card based games 
 
 This test renders a number of cards which each demonstrate different interactions, sensor input and rendering.
 
-Synchronised Play
+[Synchronised Play](https://github.com/GavWood/tutorials/wiki/Synchronised-Play)
 
 Creates an app with a set of cards which are linked. If one card is "turned over" on one instance of the app, the cards on all the instances of the app turn over.
 
