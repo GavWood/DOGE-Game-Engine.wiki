@@ -2,9 +2,9 @@ This GitHub presents an open source Game Framework and a set of tutorials / test
 
 The Game Framework provides a cross platform framework for games development across:
 
-Windows
-iPhone
-OSX
+1. Windows
+1. iPhone
+1. OSX
 
 The complete source code for the framework is published under the MIT software license.
 
