@@ -1,10 +1,12 @@
 ## Aim
-The game engine was created to support game design in new contexts. Foremost, it was designed as a tool for fast game development and is therefore easy to use. As such, it has a value in:
+The game engine was created to support game design in new contexts. Foremost, it was designed as a tool for fast game development with an emphasis on lightweight and no-fuss.
+
+DOGE can be used for:
 
 * academic research
 * learning and experimenting with code
 * creating designs quickly in game jams
-
+* commercial games
 
 ## Goals and some of the "best practices" employed
 
