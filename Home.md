@@ -30,5 +30,5 @@ The game engine is designed to be simple and deliver working game configurations
 
 The game engine includes a set of simple tutorials. The first set of tutorials look at card based games that can be played in co-located settings. These tutorials are based on the 2D rendering of cards and supply configurations for shared play with different peer-to-peer configurations.
 
-The second set of tutorials focus on 3D rendering. These include an AR build, as well as rendering 3D for a more standard evnironment.
+The second set of tutorials focus on 3D rendering. These include an AR build, as well as rendering 3D for "traditional" desktop environments.
 
