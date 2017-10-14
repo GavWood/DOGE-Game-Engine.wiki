@@ -2,7 +2,7 @@ This 3D scene renders a fish (rigged | skinned | lit | animated ) with a particl
 
 The model fish asset and its textures are published under cc attribution noncommercial.
 
-When the test is running, press F1 for debug rendering of the frustum, model bones and AABB box.
+When the tutorial is running, press F1 for debug rendering of the frustum, model bones and AABB box.
 
 ![3D lit and skinned fish blowing bubbles](https://www.baawolf.com/img/3dscene.png)
 
