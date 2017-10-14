@@ -18,20 +18,12 @@ and is published under the MIT software license.
 
 DOGE was designed for creating new game designs that can be played away from behind a desktop, such as the **social living room**, **co-located gaming** with friends, **outdoor play** and **AR (Augmented Reality)**.
 
-### What are the aims of DOGE?
-
-The following link describes the aim, the best practices used in its development, the architecture and organisation of the game engine.
-
-[Aims](https://github.com/GavWood/tutorials/wiki/Aims)
-
-[Organisation](https://github.com/GavWood/tutorials/wiki/Organisation)
-
 DOGE was primarily designed around card based games - the tutorials here include 2D rendering, but also support other primitives, 3D rendering, sound and importantly pre-configured peer-to-peer networks.
 
-[Card based games for improvised play](https://github.com/GavWood/tutorials/wiki/Card-based-games)
+### What are the aims of DOGE?
 
-3D-Demos
-The following link demonstrates the game engine's 3D rendering.
+The game engine was created to support game design in new contexts. Foremost, it was designed as a tool for fast game development for use in academic research, to help game designers learn and experiment with code, and also provide a tool for creating games at game jams. These choices are further detailed [here](https://github.com/GavWood/DOGE-Game-Engine/wiki/Goals-and-Aims).
 
-[3D-Demos](https://github.com/GavWood/tutorials/wiki/3D-Demos)
+### How does DOGE achieve these aims?
 
+The game engine uses a minimalist design aesthetic where code can be downloaded and run directly from 
