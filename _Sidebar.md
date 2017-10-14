@@ -22,4 +22,5 @@
 
 [● Tutorial : Murmurations](https://github.com/GavWood/DOGE-Game-Engine/wiki/Murmurations)
 
-
+## FAQ
+[● FAQ: Visual Studio Build Problems](https://github.com/GavWood/DOGE-Game-Engine/wiki/Visual-Studio-Build-Problems)
