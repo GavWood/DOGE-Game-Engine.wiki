@@ -7,6 +7,8 @@
 
 ## Getting Started
 [● Game Engine Folder Organisation](https://github.com/GavWood/DOGE-Game-Engine/wiki/Organisation-of-the-Game-Engine-Folder)
+[● Game Engine Folder Architecture](https://github.com/GavWood/DOGE-Game-Engine/wiki/Software-Architecture)
+
 
 ## Tutorials
 [● Tutorial : Card Test Bed](https://github.com/GavWood/DOGE-Game-Engine/wiki/Card-Test-Bed)
