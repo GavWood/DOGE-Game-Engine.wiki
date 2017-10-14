@@ -4,7 +4,7 @@ The top folder structure of the software is currently organised into folders:
 
 ### \GameFramework
 
-The game framework thin client. Contains abstracted engine and platform specific implementations to build across iOS, Mac OSX and Windows.
+The game framework thin client. Contains abstracted engine and platform specific implementations to build across iOS, Mac OS X and Windows.
 
 ### \Documentation
 
