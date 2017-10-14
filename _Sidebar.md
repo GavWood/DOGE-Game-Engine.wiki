@@ -6,7 +6,7 @@
 [● Goals and Aims](https://github.com/GavWood/DOGE-Game-Engine/wiki/Goals-and-Aims)
 
 ## Getting Started
-[● Organisation]https://github.com/GavWood/DOGE-Game-Engine/wiki/Organisation
+[● Organisation](https://github.com/GavWood/DOGE-Game-Engine/wiki/Organisation)
 
 ## Tutorials
 [● Tutorial : Card Test Bed](https://github.com/GavWood/DOGE-Game-Engine/wiki/Card-Test-Bed)
