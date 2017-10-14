@@ -4,7 +4,7 @@
 * What Is DOGE For?(#What Is DOGE For?)
 * What Are The Aims of DOGE?(#What Are The Aims of DOGE?)
 
-#What Is DOGE?
+## What Is DOGE?
 
 DOGE is a small game engine that has cross platform support for:
 
@@ -12,13 +12,13 @@ DOGE is a small game engine that has cross platform support for:
 1. iPhone
 1. OSX
 
-It is published under the MIT software license but also uses Third Party libraries.
+It is published under the MIT software license but also uses Third Party li#braries.
 
-#What Is DOGE For?
+## What Is DOGE For?
 
-DOGE is designed for creating new games that can be played away from behind a desktop, such as designing for the social living room, co-located gaming with friends, outdoor play and augmented reality.
+DOGE is designed for creating new games that can be played away from behind a desktop, such as designing for the social living room, co-located gaming with friends, outdoor play and augmented #reality.
 
-#What Are The Aims of DOGE?
+## What Are The Aims of DOGE?
 
 The following link describes the aim, best practices used in its development, and the structure and architecture.
 
