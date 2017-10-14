@@ -1,6 +1,6 @@
 ## Aim
 
-The game engine was created to allow the design of games in new contexts. It was designed to be quick to learn and provide a tool for fast game development. As such, it has a value in:
+The game engine was created to support game design in new contexts. It was designed to be quick to learn and provide a tool for fast game development. As such, it has a value in:
 
 * academic research
 * learning and experimenting with code
