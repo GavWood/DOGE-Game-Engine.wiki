@@ -8,6 +8,8 @@ In the configuration below the platform index is given one of the following:
 2. Windows build
 3. Mac OS X build
 
+When run the packer will then create a packed version of the archive with one of the extensions: iPhonez, .winglz or .osxz.
+
 ***
 ```
 <?xml version="1.0" encoding="utf-8"?>
