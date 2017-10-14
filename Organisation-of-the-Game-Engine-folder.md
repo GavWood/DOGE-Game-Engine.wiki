@@ -6,7 +6,7 @@ The game framework thin client. Contains abstracted engine and platform specific
 
 ### \Documentation
 
-This contains readme(s) for the game engine. This includes: description of third party libraries.
+This contains readme(s) for the game engine. This includes a description of third party libraries.
 
 ### \Packer
 
