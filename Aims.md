@@ -11,17 +11,17 @@ The game engine was created to support game design in new contexts. Foremost, it
 
 **Thin Client**
 
-Creating a game framework with minimum of functionality that can run "as is". This currently includes the ability to:
+The game engine encompasses the idea of a thin client. In the context of this game engine, this means it has bare functionality out-of-the-box that can fullfil the common needs for a games programmer. This includes:
 
 1. Create the window or instance of the program
-1. Render ad-hoc vertex
+1. Respond to different input devices e.g. keyboard, multi-touch, mouse and joystick
 1. Render textures and materials
 1. Render sprites
-1. Render fonts;
 1. Render models (skinning, lit and animated)
-1. Ability to program shaders
+1. Render fonts
 1. Play sound
-1. Respond to different input devices e.g. keyboard, touch, mouse and joystick
+1. Render ad-hoc vertex
+1. Ability to program shaders
 
 **Cross-platform**
 
