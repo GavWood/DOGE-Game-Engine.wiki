@@ -14,7 +14,7 @@ The following link describes the aim, best practices used in its development, an
 
 [Aims](https://github.com/GavWood/tutorials/wiki/Aims)
 
-[Structure](https://github.com/GavWood/tutorials/wiki/Useful concepts)
+[Structure](https://github.com/GavWood/tutorials/wiki/Organisation)
 
 Is is primarily designed around card based designed - the tutorials here include 2D  rendering, but also support other primitives, 3D rendering, sound and importantly pre-configured peer-to-peer networks.
 
