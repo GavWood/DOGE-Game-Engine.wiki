@@ -12,7 +12,9 @@ The source code for the game engine is published under the MIT software license 
 
 The following link describes the aim, best practices used in its development, and the structure and architecture.
 
-[Game framework documentation](https://github.com/GavWood/tutorials/wiki/Game-Framework-Architecture)
+[Aims](https://github.com/GavWood/tutorials/wiki/Aims)
+
+[Structure](https://github.com/GavWood/tutorials/wiki/Useful concepts)
 
 Is is primarily designed around card based designed - the tutorials here include 2D  rendering, but also support other primitives, 3D rendering, sound and importantly pre-configured peer-to-peer networks.
 
