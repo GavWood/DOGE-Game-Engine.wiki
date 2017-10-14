@@ -8,7 +8,7 @@ The game framework thin client. Contains abstracted engine and platform specific
 
 This contains readme(s) for the game engine. This includes: description of third party libraries.
 
-### \GameFramework_Packer
+### \Packer
 
 The packer places packed assets into archives. This reduces the build time of the main source code, if you are just working on programming code.
 
