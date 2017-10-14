@@ -30,5 +30,5 @@ The game engine uses a minimalist design aesthetic where code can be downloaded 
 
 DOGE includes a set of simple tutorials. The first set of tutorials look at card based games that can be played in a collocated setting. These tutorials are pimraruly focussed around shared play and use 2D rendering with more complex interactions.importantly pre-configured peer-to-peer networks.
 
-The second set of tutorials are focused on 3D rendering, which is illustrated with an AR build as well as standard desktop builds.
+The second set of tutorials are focused on 3D rendering, and provide n AR build, as well as standard desktop builds.
 
