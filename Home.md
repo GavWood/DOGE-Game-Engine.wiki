@@ -26,9 +26,9 @@ The game engine was created to support game design in new contexts. Foremost, it
 
 ### How does DOGE achieve these aims?
 
-The game engine uses a minimalist design aesthetic where code can be downloaded and run directly from 
+The game engine is designed to be simple and does not use its own visual building environment. Instead, its aimed at developers that are content using standard Integrated Development Environments (IDEs). Currently, the game engine can be downloaded for Visual Studio Community and XCode.
 
-DOGE includes a set of simple tutorials. The first set of tutorials look at card based games that can be played in a collocated setting. These tutorials are pimraruly focussed around shared play and use 2D rendering with more complex interactions.importantly pre-configured peer-to-peer networks.
+The game engine includes a set of simple tutorials. The first set of tutorials look at card based games that can be played in a co-located settings. These tutorials are primarily focused around shared play, 2D rendering and importantly are pre-configured around different peer-to-peer configurations.
 
-The second set of tutorials are focused on 3D rendering, and provide n AR build, as well as standard desktop builds.
+The second set of tutorials are focused on 3D rendering, and include an AR build, as well as rendering 3D for a more standard evnironment.
 
