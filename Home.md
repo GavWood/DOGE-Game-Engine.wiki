@@ -16,8 +16,12 @@ The following link describes the aim, best practices used in its development, an
 
 [Organisation](https://github.com/GavWood/tutorials/wiki/Organisation)
 
-Is is primarily designed around card based designed - the tutorials here include 2D  rendering, but also support other primitives, 3D rendering, sound and importantly pre-configured peer-to-peer networks.
+Is is primarily designed around card based games - the tutorials here include 2D rendering, but also support other primitives, 3D rendering, sound and importantly pre-configured peer-to-peer networks.
 
 [Card based games for improvised play](https://github.com/GavWood/tutorials/wiki/Card-based-games)
 
+3D-Demos
+The following link demonstrates the game engine's 3D rendering.
+
+[3D-Demos](https://github.com/GavWood/tutorials/wiki/3D-Demos)
 
