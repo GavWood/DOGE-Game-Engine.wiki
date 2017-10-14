@@ -1,7 +1,6 @@
 This is the GitHub for DOGE - (Digital-Outdoor-Gaming-Engine).
 
-DOGE was primarily designed for creating new games that can be played away from behind a desktop.
-Other interesting places include the social living room, outdoor play and augmented reality.
+DOGE was primarily designed for creating new games that can be played away from behind a desktop, such as designing for the social living room, co-located gaming with friends, outdoor play and augmented reality.
 
 The game engine has current cross platform support for:
 
