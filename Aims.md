@@ -1,10 +1,11 @@
 ## Aim
 
-This project presents a game framework intended for:
+The game engine was created to allow the design of games in new contexts. It was designed to be quick to learn and provide a tool for fast game development. As such, it has a value in:
 
-* learning and experimenting with code
-* use in game jams
 * academic research
+* learning and experimenting with code
+* creating designs quickly in game jams
+
 
 ## Goals and some of the "best practices" employed
 
