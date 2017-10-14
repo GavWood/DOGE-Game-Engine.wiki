@@ -28,7 +28,7 @@ The game engine was created to support game design in new contexts. Foremost, it
 
 The game engine is designed to be simple and deliver working game configurations from setup. It does not use its own visual building environment. Instead, it is aimed at game designers content with using standard Integrated Development Environments (IDEs). Currently, the game engine supports Visual Studio Community and XCode.
 
-The game engine includes a set of simple tutorials. The first set of tutorials look at card based games that can be played in a co-located settings. These tutorials are use 2D rendering and are configured for shared play that uses different peer-to-peer configurations.
+The game engine includes a set of simple tutorials. The first set of tutorials look at card based games that can be played in a co-located settings. These tutorials are based on the 2D rendering of cards and supply configurations for shared play with different peer-to-peer configurations.
 
-The second set of tutorials are focused on 3D rendering, and include an AR build, as well as rendering 3D for a more standard evnironment.
+The second set of tutorials focus on 3D rendering. These include an AR build, as well as rendering 3D for a more standard evnironment.
 
