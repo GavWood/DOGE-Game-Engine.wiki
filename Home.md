@@ -1,22 +1,22 @@
 ## DOGE - (Digital-Outdoor-Gaming-Engine)
 
-[1. What is DOGE?](#what-is-doge)
-[1. What can DOGE be used for?](#what-can-doge-be-used-for)
-[1. What are the aims of DOGE?](#what-are-the-aims-of-doge)
+1. [What is DOGE?](#what-is-doge)
+1. [What can DOGE be used for?](#what-can-doge-be-used-for)
+1. [What are the aims of DOGE?](#what-are-the-aims-of-doge)
 
 ### What is DOGE?
 
-DOGE is a small game engine that has cross platform support for:
+DOGE is a small game engine built with a minimal design approach with cross platform support for:
 
 1. Windows 8/10
 1. iPhone
 1. OSX
 
-It is published under the MIT software license but also uses Third Party li#braries.
+It is published under the MIT software license.
 
 ### What can DOGE be used for?
 
-DOGE is designed for creating new games that can be played away from behind a desktop, such as designing for the social living room, co-located gaming with friends, outdoor play and augmented #reality.
+DOGE can be used for designing new games that can be played away from behind a desktop, such as designing for the social living room, co-located gaming with friends, outdoor play and augmented #reality.
 
 ### What are the aims of DOGE?
 
