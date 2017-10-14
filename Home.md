@@ -6,7 +6,7 @@
 
 ### What is DOGE?
 
-DOGE is a small game engine built with the emphasis on a minimalist design aesthetic. It has cross platform support for:
+DOGE is a game engine built with the emphasis on keeping-it-simple. It has cross platform support for:
 
 * Windows 8/10
 * iPhone
