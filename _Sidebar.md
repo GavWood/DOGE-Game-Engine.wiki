@@ -6,6 +6,8 @@
 [● Goals and Aims](https://github.com/GavWood/DOGE-Game-Engine/wiki/Goals-and-Aims)
 
 ## Getting Started
+[● Building a project](https://github.com/GavWood/DOGE-Game-Engine/wiki/Building-a-project)
+
 [● Game Engine Folder Organisation](https://github.com/GavWood/DOGE-Game-Engine/wiki/Organisation-of-the-Game-Engine-Folder)
 
 [● Game Engine Architecture](https://github.com/GavWood/DOGE-Game-Engine/wiki/Software-Architecture)
