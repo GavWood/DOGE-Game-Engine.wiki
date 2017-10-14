@@ -9,8 +9,8 @@ In the configuration below the platform index is given one of the following:
 3. Mac OS X build
 
 ***
-
-'<?xml version="1.0" encoding="utf-8"?>
+`
+<?xml version="1.0" encoding="utf-8"?>
 <config>
   <project>3</project>
   <platform>2</platform>
@@ -50,5 +50,7 @@ In the configuration below the platform index is given one of the following:
             <path>/Users/localadmin/Documents/DOGE-Game-Engine/CardBasedGames/TurnTakingPlay/TurnTakingPlay/</path>
         </project>
   </projects>
-</config>'
+</config>
+`
+
 
