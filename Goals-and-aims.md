@@ -51,7 +51,7 @@ Most of the games created with this game framework load in seconds or sub-second
 
 **Playing is making**
 
-Game frameworks should be created so that "play" is part of the making. These include:
+Game engines should be created so that "playing" is part of making. We can foster this by ensuring:
 
 * Minimal build times
 * Fast loading times
