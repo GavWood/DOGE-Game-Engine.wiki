@@ -19,7 +19,9 @@ and is published under the MIT software license.
 
 DOGE can help game designers create new game designs that can be played in new and alternative contexts, such as those contexts away from behind a desktop, such as the **social living room**, **co-located gaming** with friends, **outdoor play** and **AR (Augmented Reality)**.
 
-DOGE was primarily designed around card based games - the tutorials here include 2D rendering, but also support other primitives, 3D rendering, sound and importantly pre-configured peer-to-peer networks.
+It does this through a set of simple tutorials. The first set of tutorials look at card based games that can be played in a collocated setting. These tutorials are pimraruly focussed around shared play and use 2D rendering with more complex interactions.importantly pre-configured peer-to-peer networks.
+
+The second set of tutorials are focused on 3D rendering, which is illustrated with an AR build as well as standard desktop builds.
 
 ### What are the aims of DOGE?
 
