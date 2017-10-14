@@ -46,7 +46,7 @@ It is disappointing to wait for games to load and it is mostly avoidable. Keepin
 
 Good organisation will ensure that the "mark up" stage is mimimal. Once loaded, all the assets need to be "marked up". This involves setting pointers to resource data, so the OpenGL and OpenAL libraries can be given that data.
 
-Most of the games created with this game framework load in a couple of seconds.
+Most of the games created with this game framework load in seconds or sub-second times.
 
 
 **Playing is making**
