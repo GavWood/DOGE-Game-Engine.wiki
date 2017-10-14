@@ -6,6 +6,8 @@
 
 [● Tutorial : Synchronised Play](https://github.com/GavWood/DOGE-Game-Engine/wiki/Synchronised-Play)
 
-[● Tutorial : Turn Taking Play](https://github.com/GavWood/DOGE-Game-Engine/wiki/Turn-Taking-Play)
+[● Tutorial : 3D Scene](https://github.com/GavWood/DOGE-Game-Engine/wiki/3D-Scene)
+
+[● Tutorial : Murmurations](https://github.com/GavWood/DOGE-Game-Engine/wiki/Murmurations)
 
 
