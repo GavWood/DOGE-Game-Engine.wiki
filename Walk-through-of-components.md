@@ -1,29 +1,31 @@
-## Game framework folder structure for code
+## Folder structure for code
 
-The top folder structure of the game framework is currently organised into folders:
+The top folder structure of the software is currently organised into folders:
 
 ### GameFramework
 
-Game framework thin client itself. Contains abstracted engine and platform specific implementations
+The game framework thin client. Contains abstracted engine and platform specific implementations to build across iOS, Mac OSX and Windows.
 
-### GameFramework_Documents
+### Documentation
 
-Currently used for software license and link to third party libraries
-
+This contains readme(s) for the game engine. This includes: description of third party libraries.
 
 ### GameFramework_Packer
 
-Software to pack assets into archives. This reduces the build time of the main source code, because the same person rarely needs to build the source code and assets at the same time.
-
+The packer places packed assets into archives. This reduces the build time of the main source code, if you are just working on programming code.
 
 ### GameFramework_ThirdParty
 
 Third party software libraries needed by the engine
 
 
-### GameFramework_Tutorials               
+### CardBasedGames               
 
-A set of tutorials which also function as unit tests for the game framework
+A set of tutorials which also function as unit tests for the game engine that use a paradigm of cards.
+
+### 3D-Demos
+
+These tutorials demonstrate 3D rendering.
 
 ## File naming conventions for code
 
