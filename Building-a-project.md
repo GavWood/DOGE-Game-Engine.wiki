@@ -9,7 +9,7 @@ In the configuration below the platform index is given one of the following:
 3. Mac OS X build
 
 ***
-`
+```
 <?xml version="1.0" encoding="utf-8"?>
 <config>
   <project>3</project>
@@ -51,6 +51,6 @@ In the configuration below the platform index is given one of the following:
         </project>
   </projects>
 </config>
-`
+```
 
 
