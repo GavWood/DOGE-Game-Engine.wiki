@@ -18,7 +18,7 @@ and is published under the MIT software license.
 
 ### What can DOGE be used for?
 
-DOGE is intended to help game designers create new game designs that can be played in new and alternative contexts, such as contexts away from behind the desktop monitor, such as, building for the **social living room**, **co-located gaming** with friends, **outdoor play** and **AR (Augmented Reality)**.
+DOGE intends to help game designers create new game designs that can be played in new and alternative contexts, such as contexts away from behind the desktop monitor, such as, building for the **social living room**, **co-located gaming** with friends, **outdoor play** and **AR (Augmented Reality)**.
 
 ### What are the aims of DOGE?
 
