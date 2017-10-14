@@ -17,7 +17,7 @@ and is published under the MIT software license.
 
 ### What can DOGE be used for?
 
-DOGE was designed for creating new game designs that can be played in new contexts, such as those contexts away from behind a desktop, such as the **social living room**, **co-located gaming** with friends, **outdoor play** and **AR (Augmented Reality)**.
+DOGE can help game designers create new game designs that can be played in new and alternative contexts, such as those contexts away from behind a desktop, such as the **social living room**, **co-located gaming** with friends, **outdoor play** and **AR (Augmented Reality)**.
 
 DOGE was primarily designed around card based games - the tutorials here include 2D rendering, but also support other primitives, 3D rendering, sound and importantly pre-configured peer-to-peer networks.
 
