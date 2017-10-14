@@ -22,7 +22,7 @@ DOGE intends to help game designers create new game designs that can be played i
 
 ### What are the aims of DOGE?
 
-The game engine was created to support game design in new contexts. Foremost, it was designed as a tool for fast game development for use in academic research, to help game designers learn and experiment with code, and also provide a tool for creating games at game jams. These choices are further detailed [here](https://github.com/GavWood/DOGE-Game-Engine/wiki/Goals-and-Aims).
+The game engine was created to support game design in new contexts. It was designed with several use cases in mind - from fast game prototyping in academic research, to helping game designers learn and experiment with code, and provide a reliable game engine for use at game jams. The rationale is further detailed [here](https://github.com/GavWood/DOGE-Game-Engine/wiki/Goals-and-Aims).
 
 ### How does DOGE achieve these aims?
 
