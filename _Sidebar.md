@@ -7,7 +7,7 @@
 
 ## Getting Started
 [● Game Engine Folder Organisation](https://github.com/GavWood/DOGE-Game-Engine/wiki/Organisation-of-the-Game-Engine-Folder)
-[● Game Engine Folder Architecture](https://github.com/GavWood/DOGE-Game-Engine/wiki/Software-Architecture)
+[● Game Engine Architecture](https://github.com/GavWood/DOGE-Game-Engine/wiki/Software-Architecture)
 
 
 ## Tutorials
