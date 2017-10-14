@@ -6,27 +6,27 @@
 
 ### What is DOGE?
 
-DOGE is a small game engine built with a minimal design approach with cross platform support for:
+DOGE is a small game engine built with the emphasis on a minimalist design aesthetic. It has cross platform support for:
 
 * Windows 8/10
 * iPhone
 * OSX
 
-It is published under the MIT software license.
+and is published under the MIT software license.
 
 ### What can DOGE be used for?
 
-DOGE can be used for designing new games that can be played away from behind a desktop, such as designing for the social living room, co-located gaming with friends, outdoor play and augmented reality.
+DOGE was designed for creating new game designs that can be played away from behind a desktop, such as the **social living room**, **co-located gaming** with friends, **outdoor play** and **AR (Augmented Reality)**.
 
 ### What are the aims of DOGE?
 
-The following link describes the aim, best practices used in its development, and the structure and architecture.
+The following link describes the aim, the best practices used in its development, the architecture and organisation of the game engine.
 
 [Aims](https://github.com/GavWood/tutorials/wiki/Aims)
 
 [Organisation](https://github.com/GavWood/tutorials/wiki/Organisation)
 
-Is is primarily designed around card based games - the tutorials here include 2D rendering, but also support other primitives, 3D rendering, sound and importantly pre-configured peer-to-peer networks.
+DOGE was primarily designed around card based games - the tutorials here include 2D rendering, but also support other primitives, 3D rendering, sound and importantly pre-configured peer-to-peer networks.
 
 [Card based games for improvised play](https://github.com/GavWood/tutorials/wiki/Card-based-games)
 
