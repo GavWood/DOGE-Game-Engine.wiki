@@ -11,6 +11,7 @@ The game engine has current cross platform support for:
 The source code for the game engine is published under the MIT software license but also uses Third Party libraries.
 
 The following link describes the aim, best practices used in its development, and the structure and architecture.
+
 [Game framework documentation](https://github.com/GavWood/tutorials/wiki/Game-Framework-Architecture)
 
 Is is primarily designed around card based designed - the tutorials here include 2D  rendering, but also support other primitives, 3D rendering, sound and importantly pre-configured peer-to-peer networks.
