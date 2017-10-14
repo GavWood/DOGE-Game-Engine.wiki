@@ -1,5 +1,3 @@
-![Murmurations](https://www.baawolf.com/media/murmurations.png)
-
 **What are murmurations?**
 
 Murmurations are the patterns made when hundreds of thousands of starlings come together in huge flying masses. The birds turn the sky black as they follow their airborne neighbours in this incredible wildlife spectacle.
@@ -23,3 +21,5 @@ Each of the birds pictured in the video is following a set of rules that Reynold
 Aside from being fun - understanding the maths that can represent nature can help us explore new algorithms for AI in games, or for controlling autonomous robots, which can be used in the real world to solve real problems - this might be anything from cleaning up plastics in the oceans or finding survivors after a natural disaster.
 
 This GitHub aims to provide a useful starting point to lean about these simulations and experiment with the underlying maths.
+
+![Murmurations](https://www.baawolf.com/media/murmurations.png)
