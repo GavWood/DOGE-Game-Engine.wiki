@@ -1,6 +1,6 @@
 This 3D scene renders a fish (rigged | skinned | lit | animated ) with a particle system for bubbles.
 
-Model fish asset and its textures are published under cc attribution noncommercial.
+The model fish asset and its textures are published under cc attribution noncommercial.
 
 When the test is running, press F1 for debug rendering for frustum, and model bones and AABB box.
 
