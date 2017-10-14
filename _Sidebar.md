@@ -1,3 +1,3 @@
-[. Home](https://github.com/GavWood/DOGE-Game-Engine/wiki/Home)
+[● Home](https://github.com/GavWood/DOGE-Game-Engine/wiki/Home)
 
 
