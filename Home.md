@@ -4,7 +4,7 @@ DOGE was primarily designed for creating new games that can be played away from 
 
 The game engine has current cross platform support for:
 
-1. Windows
+1. Windows 8/10
 1. iPhone
 1. OSX
 
