@@ -1,6 +1,4 @@
-## Folder structure for code
-
-The top folder structure of the software is currently organised into folders:
+Once the game engine has been downloaded from source control you can see its complete structure in the file system, whether this is the Windows' filing system, or the filing system of a Mac.
 
 ### \GameFramework
 
