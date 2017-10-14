@@ -8,9 +8,9 @@
 
 DOGE is a small game engine built with a minimal design approach with cross platform support for:
 
-*. Windows 8/10
-*. iPhone
-*. OSX
+* Windows 8/10
+* iPhone
+* OSX
 
 It is published under the MIT software license.
 
