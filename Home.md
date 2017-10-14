@@ -16,7 +16,7 @@ It is published under the MIT software license.
 
 ### What can DOGE be used for?
 
-DOGE can be used for designing new games that can be played away from behind a desktop, such as designing for the social living room, co-located gaming with friends, outdoor play and augmented #reality.
+DOGE can be used for designing new games that can be played away from behind a desktop, such as designing for the social living room, co-located gaming with friends, outdoor play and augmented reality.
 
 ### What are the aims of DOGE?
 
