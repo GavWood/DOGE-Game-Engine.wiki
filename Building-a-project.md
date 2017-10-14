@@ -10,44 +10,45 @@ In the configuration below the platform index is given one of the following:
 
 ***
 
-`<?xml version="1.0" encoding="utf-8"?>`
-`<config>`
-  `<project>3</project>`
-  `<platform>2</platform>`
-  `<projects>`
-        `<project>`
-            `<id>1</id>`
-            `<path>/Users/localadmin/Documents/DOGE-Game-Engine/3D-Demo/3DScene/3DScene/</path>`
-        `</project>`
+'<?xml version="1.0" encoding="utf-8"?>
+<config>
+  <project>3</project>
+  <platform>2</platform>
+  <projects>
+        <project>
+            <id>1</id>
+            <path>/Users/localadmin/Documents/DOGE-Game-Engine/3D-Demo/3DScene/3DScene/</path>
+        </project>
         
-        `<project>`
-            `<id>2</id>`
-            `<path>c:\github\DOGE-Game-Engine\3D-Demos\3DScene\3DScene\</path>`
-        `</project>`
+        <project>
+            <id>2</id>
+            <path>c:\github\DOGE-Game-Engine\3D-Demos\3DScene\3DScene\</path>
+        </project>
 
-        `<project>`
-            `<id>3</id>`
-            `<path>c:\github\DOGE-Game-Engine\3D-Demos\Murmurations\Murmuration\</path>`
-        `</project>`
+        <project>
+            <id>3</id>
+            <path>c:\github\DOGE-Game-Engine\3D-Demos\Murmurations\Murmuration\</path>
+        </project>
         
-        `<project>`
-            `<id>4</id>`
-            `<path>/Users/localadmin/Documents/DOGE-Game-Engine/CardBasedGames/CardTestBed/Tutorial1/</path>`
-        `</project>`
+        <project>
+            <id>4</id>
+            <path>/Users/localadmin/Documents/DOGE-Game-Engine/CardBasedGames/CardTestBed/Tutorial1/</path>
+        </project>
 
-        `<project>`
-            `<id>5</id>`
-            `<path>\github\DOGE-Game-Engine\CardBasedGames\CardTestBed\Tutorial1\</path>`
-        `</project>`
+        <project>
+            <id>5</id>
+            <path>\github\DOGE-Game-Engine\CardBasedGames\CardTestBed\Tutorial1\</path>
+        </project>
         
-        `<project>`
-            `<id>6</id>`
-            `<path>/Users/localadmin/Documents/DOGE-Game-Engine/CardBasedGames/SynchronisedPlay/SynchronisedPlay/</path>`
-        `</project>`
+        <project>
+            <id>6</id>
+            <path>/Users/localadmin/Documents/DOGE-Game-Engine/CardBasedGames/SynchronisedPlay/SynchronisedPlay/</path>
+        </project>
         
-        `<project>`
-            `<id>7</id>`
-            `<path>/Users/localadmin/Documents/DOGE-Game-Engine/CardBasedGames/TurnTakingPlay/TurnTakingPlay/</path>`
-        `</project>`
-  `</projects>`
-`</config>`
+        <project>
+            <id>7</id>
+            <path>/Users/localadmin/Documents/DOGE-Game-Engine/CardBasedGames/TurnTakingPlay/TurnTakingPlay/</path>
+        </project>
+  </projects>
+</config>'
+
