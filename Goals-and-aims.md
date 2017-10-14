@@ -24,7 +24,7 @@ The game engine encompasses the idea of a thin client. In the context of this ga
 
 **Cross-platform**
 
-The game framework is cross-platform i.e. the game logic does not need to worry about a particular platform or OS, although apps and games, can respond to the platform they are running upon.
+The game engine is cross-platform, which means the game designer does not need to overly concern themselves with writing platform specific code. Native libraries are used in the engine e.g. augmented reality and vibrating notifications etc.
 
 **Minimal build times**
 
