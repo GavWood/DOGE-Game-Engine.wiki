@@ -14,7 +14,7 @@ It has cross platform support for:
 * iPhone
 * OSX
 
-and is published under the MIT software license.
+DOGE is published under the MIT software license.
 
 ### What can DOGE be used for?
 
