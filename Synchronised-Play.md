@@ -1,6 +1,6 @@
-This test allows players to look through a stack of playing cards - one card at a time.
+The Synchronised Play tutorial allows players to look through a stack of playing cards - one card at a time.
 
-The app creates an ad-hoc network between mobile devices or the Windows instance of the app.
+The tutorial creates an ad-hoc network between mobile devices or the Windows instance of the app.
 
 When a card is turned over, a network event is sent through the network bus which means all the devices receive that event.
 
