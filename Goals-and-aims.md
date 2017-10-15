@@ -12,7 +12,7 @@ DOGE has so far been used for:
 
 **Thin Client**
 
-The game engine encompasses the idea of a thin client. In the context of this game engine, this means it has bare functionality out-of-the-box that can fullfil the common needs for a games programmer. This includes:
+The game engine encompasses the idea of a thin client. In the context of this game engine, this means it has bare functionality out-of-the-box that can fullfil basic needs for a games designer without too much baggage. This includes:
 
 1. Create the window or instance of the program
 1. Respond to different input devices e.g. keyboard, multi-touch, mouse and joystick
