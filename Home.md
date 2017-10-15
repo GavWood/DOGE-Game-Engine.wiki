@@ -26,7 +26,7 @@ The game engine was created to support game design in new contexts. It was desig
 
 ### How does DOGE achieve these aims?
 
-DOGE is designed to be simple and create a working game prototypes from its setup. The game engine does not use its own visual building environment. Instead, it is aimed at game designers content with using standard Integrated Development Environments (IDEs). Currently, the game engine has tutorials which can be built in Visual Studio Community and XCode.
+DOGE is designed to be simple and create a working game prototypes from its setup. The game engine does not use its own visual building environment. Instead, it is aimed at game designers content with using standard Integrated Development Environments (IDEs). The latest tutorials which can be built with either Visual Studio Community or XCode.
 
 The first set of tutorials look at card based games that can be played in co-located settings. These tutorials are based on the 2D rendering of cards and supply configurations for shared play with different peer-to-peer configurations.
 
