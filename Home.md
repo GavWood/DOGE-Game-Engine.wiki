@@ -28,7 +28,7 @@ The game engine was created to support game design in new contexts. It was desig
 
 DOGE is designed to be simple and create a working game prototypes from its setup. The game engine does not use its own visual building environment. Instead, it is aimed at game designers content with using standard Integrated Development Environments (IDEs). The latest tutorials which can be built with either Visual Studio Community or XCode.
 
-The first set of tutorials look at card based games that facilitate co-located play between players. These tutorials are based on the 2D rendering of cards and supply configurations for shared play with different peer-to-peer configurations.
+The first set of tutorials create card based games that facilitate co-located play between players. These tutorials are based on the 2D rendering of cards and supply configurations for shared play with different peer-to-peer configurations.
 
 The second set of tutorials focus on 3D rendering. These include an AR build, as well as 3D rendering in more "traditional" desktop environments.
 
