@@ -12,4 +12,4 @@ This test demonstrates the core functionality of the game-framework presented us
 
 **Card 6** renders a 3D cube - using code similar to [3D-scene](https://github.com/GavWood/Game-Framework/wiki/3D-Scene).
 
-**Card 7** samples the frequency and amplitude in real time.
+**Card 7** samples the current audio frequency and amplitude in real time.
