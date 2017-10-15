@@ -38,7 +38,7 @@ Underlying game framework structures nearly entirely avoid STL. This reduces com
 
 **Reliance on third-party libraries**
 
-The use of third party software is necessary and convenient. However, smaller libraries with permissable licenses have been chosen in preference to others.
+The use of third party software is necessary and convenient. However, smaller libraries with permissive licenses have been chosen in preference to others.
 
 **Loading times**
 
