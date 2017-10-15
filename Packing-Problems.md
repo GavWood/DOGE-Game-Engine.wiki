@@ -1,4 +1,4 @@
-The Packer will report an error if it cannot find the config.xml with the location of projects.
+The Packer will report an error if it cannot find the config.xml by its second attempt.
 
 ```
 I/O warning : failed to load external entity "/github/DOGE-Game-Engine/Packer/config.xml"
