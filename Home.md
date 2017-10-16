@@ -1,4 +1,4 @@
-## DOGE - (Digital-Outdoor-Gaming-Engine)
+## DOGE
 
 1. [What is DOGE?](#what-is-doge)
 1. [What can DOGE be used for?](#what-can-doge-be-used-for)
@@ -8,7 +8,9 @@
 ### What is DOGE?
 
 DOGE is a game engine built to explore games in new contexts with an emphasis on keeping-it-simple.
-It has cross platform support for:
+The acronym stands for Digital-Outdoor-Game-Engine. Of course, the O here is a little flexible - it can also mean Outside, Outfield and Other.
+
+DOGE has cross platform support for:
 
 * Windows 8/10
 * iPhone
