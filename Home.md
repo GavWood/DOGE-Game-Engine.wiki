@@ -32,5 +32,5 @@ DOGE is designed to be simple and create a working game prototypes from its setu
 
 The first set of tutorials create card based games that facilitate co-located play between players. These tutorials are based on the 2D rendering of cards and supply configurations for shared play with different peer-to-peer configurations.
 
-The second set of tutorials focus on 3D rendering. These include an AR build, as well as 3D rendering in more "traditional" desktop environments.
+The second set of tutorials focus on 3D rendering. These cross compile to create an AR version, as well as "traditional" 3D version on Mac OS X and Windows which enable the software to be tested without a mobile phone.
 
