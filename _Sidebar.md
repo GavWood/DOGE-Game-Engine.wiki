@@ -27,7 +27,7 @@
 [● Tutorial : Murmurations](https://github.com/GavWood/DOGE-Game-Engine/wiki/Murmurations)
 
 ## License
-[● Tutorial : Card Test Bed](https://github.com/GavWood/DOGE-Game-Engine/wiki/License)
+[● BSD 3 Clause (New BSD) license](https://github.com/GavWood/DOGE-Game-Engine/wiki/BSD 3 Clause (New BSD) license)
 
 ## FAQ
 [● FAQ: Visual Studio Build Problems](https://github.com/GavWood/DOGE-Game-Engine/wiki/Visual-Studio-Build-Problems)
