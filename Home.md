@@ -34,6 +34,6 @@ DOGE is designed to be simple and allows the creation of working game prototypes
 
 The game engine does not use a visual scene editor or equivalent environment. Instead, it is aimed at game designers content with using standard Integrated Development Environments (IDEs). Correspondingly, the underlying gameframework and the game engine tutorials can be built with Visual Studio Community and XCode.
 
-The first set of tutorials create card based games that facilitate co-located play between players. These tutorials are based on the 2D rendering of simple cards and supply configurations for shared play with different peer-to-peer configurations.
+The tutorials create card based games that facilitate co-located play between players. These tutorials are based on the 2D rendering of simple cards and supply configurations for shared play with different peer-to-peer configurations.
 
-The work in progress 3D-Demo tutorials focus on 3D rendering. The tutorial 3D-Scene cross compiles to create an AR version on iOS, and a more standard 3D viewport on Mac OS X and Windows allowing the software to be tested without a mobile phone.
+Lastly, there are a set of **coding playgrounds** that include a 3D scene demo, that automatically switches to AR on mobile, a simulation of a murmuration, and a work in progress bare bones sandbox that links with Thomas Perl's PS Move API.
