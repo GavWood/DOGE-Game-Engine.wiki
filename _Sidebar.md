@@ -38,4 +38,4 @@
 
 ## Digital playing around
 
-[● Linking with PS-Move](https://github.com/GavWood/DOGE-Game-Engine/wiki/PS-Move)
+[● Fun with PS-Move](https://github.com/GavWood/DOGE-Game-Engine/wiki/PS-Move)
