@@ -20,7 +20,9 @@ DOGE is published under the Simplified BSD License.
 
 ### What can DOGE be used for?
 
-DOGE intends to help game designers create new game designs in new contexts. The game engine was packaged together in response to creating games in new and alternative contexts - this started by thinking about games more playfully, what do games look like when taken away from behind the desktop monitor, such as, building co-located party games for the **social living room**, thinking about **outdoor play** and experimenting with **AR (Augmented Reality)**.
+DOGE intends to help game designers create new game designs in new contexts. The game engine was packaged together in explore games in new and alternative contexts.
+
+This work started through thinking about making games inspired by more traditional play. What do games look like when taken away from behind the desktop monitor and used to scaffold and structure play more loosely. How might we make games tools to build co-located party games for the **social living room**, thinking about **outdoor play** and experimenting with **AR (Augmented Reality)**?
 
 ### What are the aims of DOGE?
 
