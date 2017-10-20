@@ -22,7 +22,9 @@ DOGE is published under the Simplified BSD License.
 
 DOGE intends to help game designers create new game designs in new contexts. The game engine was packaged together in explore games in new and alternative contexts.
 
-This work started through thinking about making games inspired by more traditional play. What do games look like when taken away from behind the desktop monitor and used to scaffold and structure play more loosely. How might we make games tools to build co-located party games for the **social living room**, thinking about **outdoor play** and experimenting with **AR (Augmented Reality)**?
+This work started through thinking about making games inspired by more traditional play. What do games look like when taken away from behind the desktop monitor and used to scaffold and structure play more loosely so that the player embodies some of the game rules, as well as those formalised in the games logic.
+
+How might we take this thinking and build co-located party games for the **social living room**, design for **outdoor play** and what can we explore through **AR (Augmented Reality)**?
 
 ### What are the aims of DOGE?
 
