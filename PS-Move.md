@@ -1,6 +1,6 @@
 The PS Move project in the 3D demos folder is currently work in progress.
 
-It uses Thomas Perl's library (https://github.com/thp/psmoveapi) to interface with the Play Station Move controllers.
+It uses Thomas Perl's library (https://github.com/thp/psmoveapi) to interface with the PlayStation Move controllers.
 
 I am currently using this project to visualise PS Move controllers.
 
