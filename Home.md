@@ -34,11 +34,12 @@ Specifically, it was designed with several settings in mind, from fast game prot
 
 ### How does DOGE achieve these aims?
 
-DOGE is designed to be simple and create a working game prototypes from its setup, and does use a visual scene editor or equivalent environment. Instead, it is aimed at game designers content with using standard Integrated Development Environments (IDEs). The latest tutorials which can be built with either Visual Studio Community or XCode.
+DOGE is designed to be simple and create working game prototypes from its setup. It does not use a visual scene editor or equivalent environment. Instead, it is aimed at game designers content with using standard Integrated Development Environments (IDEs). Correspondingly, its tutorials which can be built with either Visual Studio Community or XCode.
 
-The first set of tutorials create card based games that facilitate co-located play between players. These tutorials are based on the 2D rendering of cards and supply configurations for shared play with different peer-to-peer configurations.
+The first set of tutorials create card based games that facilitate co-located play between players. These tutorials are based on the 2D rendering of simple cards and supply configurations for shared play with different peer-to-peer configurations.
 
 The second set of tutorials focus on 3D rendering.
 
-3D-Demo cross compiles to create an AR version on iOS, as well as supporting a "traditional" 3D viewport on Mac OS X and Windows which enables the software to be tested without a mobile phone.
+* The 3D-Demo cross compiles to create an AR version on iOS, as well as supporting a "traditional" 3D viewport on Mac OS X and Windows which enables the software to be tested without a mobile phone.
 
+* The murmurations demo was released in response to being frequently contacted for the source code used in these two [YouTube videos](https://www.youtube.com/watch?v=nbbd5uby0sY).
