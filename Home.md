@@ -24,11 +24,13 @@ DOGE was packaged together to help game designers explore new game designs - ins
 
 I'm personally interested in what games look like when we draw upon and remediate traditional forms of play, and the question, what do games look like when the game player themselves starts to embody the rules and we formalise fewer rules in the game logic?
 
-How might we take this thinking and build new co-located party games for the **social living room**, design for **outdoor play** or even think about **AR (Augmented Reality)** games?
+How might we take this thinking and build new co-located party games for the **social living room**, design for **outdoor play** or even think about the role of **AR (Augmented Reality)** in games?
 
 ### What are the aims of DOGE?
 
-The game engine was created to support game design in new contexts. It was designed with several use cases in mind - from fast game prototyping in academic research, to helping game designers learn and experiment with code, and to provide a reliable game engine for use at game jams. The rationale is further detailed [here](https://github.com/GavWood/DOGE-Game-Engine/wiki/Goals-and-Aims).
+The game engine was created to support new types of game designs in new contexts.
+
+Specifically, it was designed with several settings in mind, from fast game prototyping in academic research, to help game designers learn and experiment with code, and to provide a reliable game engine for use at game jams. The rationale is further detailed [here](https://github.com/GavWood/DOGE-Game-Engine/wiki/Goals-and-Aims).
 
 ### How does DOGE achieve these aims?
 
