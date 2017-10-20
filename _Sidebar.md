@@ -4,7 +4,7 @@
 
 ## Getting Started
 * [Packing a project](https://github.com/GavWood/DOGE-Game-Engine/wiki/Packing-a-project)
-* [Game Engine Folder Organisation](https://github.com/GavWood/DOGE-Game-Engine/wiki/Organisation-of-the-Game-Engine-Folder)
+* [Game Engine Folder Organisation](https://github.com/GavWood/DOGE-Game-Engine/wiki/Game-Engine-Folder-Organisation)
 * [Game Engine Architecture](https://github.com/GavWood/DOGE-Game-Engine/wiki/Software-Architecture)
 * [Coding Standards](https://github.com/GavWood/DOGE-Game-Engine/wiki/Coding-Standards)
 
