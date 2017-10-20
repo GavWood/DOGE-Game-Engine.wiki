@@ -20,6 +20,7 @@ Each of the birds pictured in the video is following a set of rules that Reynold
 
 Aside from being fun - understanding the maths that can represent nature can help us explore new algorithms for AI in  which can be used in robotics to solve real problems.
 
-This GitHub aims to provide a useful starting point to lean about these simulations and experiment with the underlying maths.
+This GitHub aims to provide a useful starting point to lean about these simulations and experiment with the underlying maths. The code was released in response to being continually contacted for the source code used in these two [YouTube videos](https://www.youtube.com/watch?v=nbbd5uby0sY).
+
 
 ![Murmurations](https://www.baawolf.com/media/murmurations.png)
