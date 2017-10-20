@@ -34,7 +34,7 @@ Specifically, it was designed with several settings in mind, from fast game prot
 
 ### How does DOGE achieve these aims?
 
-DOGE is designed to be simple and create working game prototypes from its setup. It does not use a visual scene editor or equivalent environment. Instead, it is aimed at game designers content with using standard Integrated Development Environments (IDEs). Correspondingly, its tutorials which can be built with either Visual Studio Community or XCode.
+DOGE is designed to be simple and allows the creation of working game prototypes from its setup. It does not use a visual scene editor or equivalent environment. Instead, it is aimed at game designers content with using standard Integrated Development Environments (IDEs). Correspondingly, its tutorials which can be built with either Visual Studio Community or XCode.
 
 The first set of tutorials create card based games that facilitate co-located play between players. These tutorials are based on the 2D rendering of simple cards and supply configurations for shared play with different peer-to-peer configurations.
 
