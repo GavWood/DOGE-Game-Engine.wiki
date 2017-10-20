@@ -26,12 +26,8 @@
 
 [● Tutorial : Murmurations](https://github.com/GavWood/DOGE-Game-Engine/wiki/Murmurations)
 
----
-
 ## Playing About
 [● Fun with PS-Move](https://github.com/GavWood/DOGE-Game-Engine/wiki/PS-Move)
-
----
 
 ## FAQ
 [● FAQ: Visual Studio Build Problems](https://github.com/GavWood/DOGE-Game-Engine/wiki/Visual-Studio-Build-Problems)
