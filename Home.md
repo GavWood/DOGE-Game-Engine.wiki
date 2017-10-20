@@ -36,8 +36,4 @@ The game engine does not use a visual scene editor or equivalent environment. In
 
 The first set of tutorials create card based games that facilitate co-located play between players. These tutorials are based on the 2D rendering of simple cards and supply configurations for shared play with different peer-to-peer configurations.
 
-The second set of tutorials focus on 3D rendering.
-
-* The 3D-Demo cross compiles to create an AR version on iOS, as well as supporting a "traditional" 3D viewport on Mac OS X and Windows which enables the software to be tested without a mobile phone.
-
-* The murmurations demo was released in response to being frequently contacted for the source code used in these two [YouTube videos](https://www.youtube.com/watch?v=nbbd5uby0sY).
+The second set of tutorials focus on 3D rendering. The 3D demo cross compiles to create an AR version on iOS, and a more standard 3D viewport on Mac OS X and Windows allowing the software to be tested without a mobile phone or deployed faster.
