@@ -30,7 +30,7 @@ How might we take this thinking and build new co-located party games for the **s
 
 ### How does DOGE achieve these aims?
 
-DOGE is designed to be simple and allows the creation of working game prototypes from its setup. In order to do this, it presents an extensible game engine with an easy to understand structure and simple tutorials.
+DOGE is designed to be simple and allows the creation of working game prototypes from setup. In order to do this, it presents an extensible game engine with an easy to understand structure and simple tutorials.
 
 The game engine does not use a visual scene editor or equivalent environment. Instead, it is aimed at game designers content with using standard Integrated Development Environments (IDEs). Correspondingly, the underlying gameframework and the game engine tutorials can be built with Visual Studio Community and XCode.
 
