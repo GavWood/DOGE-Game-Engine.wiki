@@ -26,7 +26,11 @@
 
 [● Tutorial : Murmurations](https://github.com/GavWood/DOGE-Game-Engine/wiki/Murmurations)
 
-[● Tutorial : PS-Move](https://github.com/GavWood/DOGE-Game-Engine/wiki/PS-Move)
+---
+
+## Playing About
+[● Fun with PS-Move](https://github.com/GavWood/DOGE-Game-Engine/wiki/PS-Move)
+
 ---
 
 ## FAQ
