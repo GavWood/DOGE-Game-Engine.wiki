@@ -20,7 +20,7 @@ DOGE is published under the Simplified BSD License.
 
 ### What is the purpose of Doge?
 
-DOGE was packaged together to help game designers explore new game designs - inspired by game designers like the http://www.gutefabrik.com/, the [Copenhagen Game Collective ](http://www.copenhagengamecollective.org) and the sadly closed http://gameovenstudios.com/.
+DOGE was packaged together to help game designers explore new game designs - inspired by game designers like http://www.gutefabrik.com/, the [Copenhagen Game Collective ](http://www.copenhagengamecollective.org) and the sadly closed http://gameovenstudios.com/.
 
 I'm personally interested in what games look like when we draw upon and remediate traditional forms of play, and the question, what do games look like when the game player themselves starts to embody the rules and we formalise fewer rules in the game logic?
 
