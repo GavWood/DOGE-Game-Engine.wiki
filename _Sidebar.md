@@ -13,12 +13,11 @@
 * [Tutorial : Synchronised Play](https://github.com/GavWood/DOGE-Game-Engine/wiki/Synchronised-Play)
 * [Tutorial : Turn Taking Play](https://github.com/GavWood/DOGE-Game-Engine/wiki/Turn-Taking-Play)
 
-## FAQ
-* [FAQ : Visual Studio Build Problems](https://github.com/GavWood/DOGE-Game-Engine/wiki/Visual-Studio-Build-Problems)
-* [FAQ : Packing Problems](https://github.com/GavWood/DOGE-Game-Engine/wiki/Packing-Problems)
-
 ## Sandboxes
 * [Tutorial : 3D Scene](https://github.com/GavWood/DOGE-Game-Engine/wiki/3D-Scene)
 * [Murmurations](https://github.com/GavWood/DOGE-Game-Engine/wiki/Murmurations)
 * [PS-Move](https://github.com/GavWood/DOGE-Game-Engine/wiki/PS-Move)
 
+## FAQ
+* [FAQ : Visual Studio Build Problems](https://github.com/GavWood/DOGE-Game-Engine/wiki/Visual-Studio-Build-Problems)
+* [FAQ : Packing Problems](https://github.com/GavWood/DOGE-Game-Engine/wiki/Packing-Problems)
