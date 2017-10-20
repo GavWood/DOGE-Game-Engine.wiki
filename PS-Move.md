@@ -4,4 +4,4 @@ It uses Thomas Perl's library (https://github.com/thp/psmoveapi) to interface wi
 
 I am currently using this project to visualise PS Move controllers.
 
-To get a better approximation of the controllers position you can add in the Madgwick AHRS sensor fusion algorithm.
+To get a better approximation of the controllers position you can add in the Madgwick AHRS sensor fusion algorithm which is published under a GPL license.
