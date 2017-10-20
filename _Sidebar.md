@@ -14,7 +14,7 @@
 * [Tutorial : Turn Taking Play](https://github.com/GavWood/DOGE-Game-Engine/wiki/Turn-Taking-Play)
 
 ## Sandboxes
-* [Tutorial : 3D Scene](https://github.com/GavWood/DOGE-Game-Engine/wiki/3D-Scene)
+* [3D-Scene](https://github.com/GavWood/DOGE-Game-Engine/wiki/3D-Scene)
 * [Murmurations](https://github.com/GavWood/DOGE-Game-Engine/wiki/Murmurations)
 * [PS-Move](https://github.com/GavWood/DOGE-Game-Engine/wiki/PS-Move)
 
