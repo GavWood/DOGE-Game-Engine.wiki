@@ -20,11 +20,11 @@ DOGE is published under the Simplified BSD License.
 
 ### What can DOGE be used for?
 
-DOGE was packaged together to help game designers explore new game designs - inspired by game designers like [Copenhagen Game Collective ](http://www.copenhagengamecollective.org).
+DOGE was packaged together to help game designers explore new game designs - inspired by work elsewhere - game designers like http://www.gutefabrik.com/, the [Copenhagen Game Collective ](http://www.copenhagengamecollective.org) and the sadly closed http://gameovenstudios.com/.
 
-For me, I'm interested in what games look like when we draw upon traditional play, and the question of what games look like when we start to scaffold and structure play more loosely so that the player embodies some of the game rules, as well as those formalised in the games logic.
+I'm personally interested in what games look like when we draw upon and remediate traditional forms of play, and the question, what do games look like when the game player themselves starts to embody the rules and we formalise fewer rules in the game logic?
 
-How might we take this thinking and build co-located party games for the **social living room**, design for **outdoor play** and what can we explore through **AR (Augmented Reality)**?
+How might we take this thinking and build new co-located party games for the **social living room**, design for **outdoor play** or even think about **AR (Augmented Reality)** games?
 
 ### What are the aims of DOGE?
 
