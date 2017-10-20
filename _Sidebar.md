@@ -1,9 +1,9 @@
 
 
 ## Overview
-[● Home](https://github.com/GavWood/DOGE-Game-Engine/wiki/Home)
+* [Home](https://github.com/GavWood/DOGE-Game-Engine/wiki/Home)
 
-[● Goals and Aims](https://github.com/GavWood/DOGE-Game-Engine/wiki/Goals-and-Aims)
+* [Goals and Aims](https://github.com/GavWood/DOGE-Game-Engine/wiki/Goals-and-Aims)
 
 ## Getting Started
 * [Packing a project](https://github.com/GavWood/DOGE-Game-Engine/wiki/Packing-a-project)
@@ -12,15 +12,11 @@
 * [Coding Standards](https://github.com/GavWood/DOGE-Game-Engine/wiki/Coding-Standards)
 
 ## Tutorials
-[● Tutorial : Card Test Bed](https://github.com/GavWood/DOGE-Game-Engine/wiki/Card-Test-Bed)
-
-[● Tutorial : Synchronised Play](https://github.com/GavWood/DOGE-Game-Engine/wiki/Synchronised-Play)
-
-[● Tutorial : Turn Taking Play](https://github.com/GavWood/DOGE-Game-Engine/wiki/Turn-Taking-Play)
-
-[● Tutorial : 3D Scene](https://github.com/GavWood/DOGE-Game-Engine/wiki/3D-Scene)
-
-[● Tutorial : Murmurations](https://github.com/GavWood/DOGE-Game-Engine/wiki/Murmurations)
+* [Tutorial : Card Test Bed](https://github.com/GavWood/DOGE-Game-Engine/wiki/Card-Test-Bed)
+* [Tutorial : Synchronised Play](https://github.com/GavWood/DOGE-Game-Engine/wiki/Synchronised-Play)
+* [Tutorial : Turn Taking Play](https://github.com/GavWood/DOGE-Game-Engine/wiki/Turn-Taking-Play)
+* [Tutorial : 3D Scene](https://github.com/GavWood/DOGE-Game-Engine/wiki/3D-Scene)
+* [Tutorial : Murmurations](https://github.com/GavWood/DOGE-Game-Engine/wiki/Murmurations)
 
 ## Digital Playing About
-[● Fun with PS-Move](https://github.com/GavWood/DOGE-Game-Engine/wiki/PS-Move)
+* [Fun with PS-Move](https://github.com/GavWood/DOGE-Game-Engine/wiki/PS-Move)
