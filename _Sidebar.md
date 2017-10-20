@@ -18,5 +18,10 @@
 * [Tutorial : 3D Scene](https://github.com/GavWood/DOGE-Game-Engine/wiki/3D-Scene)
 * [Tutorial : Murmurations](https://github.com/GavWood/DOGE-Game-Engine/wiki/Murmurations)
 
+## FAQ
+* [FAQ : Visual Studio Build Problems](https://github.com/GavWood/DOGE-Game-Engine/wiki/Visual-Studio-Build-Problems)
+* [FAQ : Packing Problems](https://github.com/GavWood/DOGE-Game-Engine/wiki/Packing-Problems)
+
 ## Digital Playing About
 * [Fun with PS-Move](https://github.com/GavWood/DOGE-Game-Engine/wiki/PS-Move)
+
