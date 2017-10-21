@@ -20,7 +20,7 @@ DOGE is published under the Simplified BSD License.
 
 ### What are the aims of Doge?
 
-DOGE was packaged together to help game designers explore new game designs - inspired by game designers like http://www.gutefabrik.com/, the [Copenhagen Game Collective ](http://www.copenhagengamecollective.org) and the sadly closed http://gameovenstudios.com/.
+DOGE was packaged together to help game designers explore new game designs - inspired by the games built by http://www.gutefabrik.com/, the [Copenhagen Game Collective ](http://www.copenhagengamecollective.org) and the sadly closed http://gameovenstudios.com/.
 
 It was designed with several settings in mind, from fast game prototyping in academic research, to help game designers learn and experiment with code, and to provide a reliable game engine for use at game jams. The rationale is further detailed [here](https://github.com/GavWood/DOGE-Game-Engine/wiki/Goals-and-Aims).
 
