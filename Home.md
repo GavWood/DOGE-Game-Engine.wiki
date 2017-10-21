@@ -36,4 +36,4 @@ The game engine does not use a visual scene editor or equivalent environment. In
 
 The tutorials create card based games that facilitate co-located play between players. These tutorials are based on the 2D rendering of simple cards and supply configurations for shared play with different peer-to-peer configurations.
 
-Lastly, there are a set of sandboxes that include a 3D scene demo, that automatically switches to AR on mobile, a simulation of a murmuration, and a work in progress project that links with Thomas Perl's PS Move API.
+Additionally, there are a set of sandboxes that include a 3D scene demo, that automatically switches to AR on mobile, a simulation of a murmuration, and a work in progress project that links with Thomas Perl's PS Move API.
