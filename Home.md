@@ -8,7 +8,7 @@
 ### What is DOGE?
 
 DOGE is a game engine built to explore games in new contexts with an emphasis on keeping-it-simple.
-The acronym stands for Digital-Outdoor-Game-Engine. However, the O here is flexible - it can also mean Outside, Outfield and Other.
+The acronym stands for Digital-Outdoor-Game-Engine. However, the O here is flexible - it can also mean Open, Outside and Other.
 
 DOGE has current cross platform support for:
 
