@@ -1,6 +1,8 @@
-The game engine uses archives to provide assets at run time. It is capable of running without assets but would not have fonts or materials for output.
+The game engine uses archives to provide assets needed by the app at run time. Apps are capable of running without assets but would not have fonts or materials for output.
 
-Archives need to be packed for the platform and are built with the Packer tool. The Packer uses the following config.xml file to determine which project to build and for which platform.
+Archives enable the game engine to load new content run time which can be supplied as downloadable content (DLC).
+
+Archives need to be packed for the target platform and are built with the Packer tool. The Packer uses the following config.xml file to determine which project to build and for which platform.
 
 In the configuration below the platform index is given one of the following:
 
@@ -8,7 +10,7 @@ In the configuration below the platform index is given one of the following:
 2. Windows build
 3. Mac OS X build
 
-When run the packer will then create a packed version of the archive with one of the extensions: iPhonez, .winglz or .osxz.
+When run the packer will then create a packed version of the archive with one of the extensions: iPhonez, .winglz or .osxz which the app picks up from the release folder.
 
 ***
 ```
