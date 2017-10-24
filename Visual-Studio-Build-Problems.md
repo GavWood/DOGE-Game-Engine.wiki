@@ -10,6 +10,6 @@ The current Bullet version in the game engine has includes which have folder str
 #include "LinearMath/btAlignedObjectArray.h"
 ```
 
-To deal with this the Head Search Path: $PROJECT_DIR/../../../GameFramework_ThirdParty/bullet has been included in the build settings.
+To deal with this the recursive Head Search Path: $PROJECT_DIR/../../../GameFramework_ThirdParty/bullet has been included in the build settings.
 
 
