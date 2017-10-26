@@ -14,7 +14,7 @@
 * [Tutorial : Turn Taking Play](https://github.com/GavWood/DOGE-Game-Engine/wiki/Turn-Taking-Play)
 
 ## Features
-* [Many mouse](https://github.com/GavWood/DOGE-Game-Engine/wiki/Many-Mouse)
+* [Many Mouse](https://github.com/GavWood/DOGE-Game-Engine/wiki/Many-Mouse)
 
 ## Sandboxes
 * [3D-Scene](https://github.com/GavWood/DOGE-Game-Engine/wiki/3D-Scene)
