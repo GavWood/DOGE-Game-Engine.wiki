@@ -6,7 +6,7 @@ The library is useful for a game engine because it lets the game designer experi
 
 The following is an example code snippet that can calculate the average position of all the connected mice that are being held.
 
-'''
+```
 #include "BtBase.h"
 #include "BtTypes.h"
 #include "MtVector2.h"
@@ -24,6 +24,6 @@ for( BtU32 i=0; i<MaxTouches; i++ )
    }
 }
 MtVector2 v2AveragePosition = v2SummedPositions / count;
-'''
+```
 
 
