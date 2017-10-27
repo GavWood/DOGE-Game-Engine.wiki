@@ -2,7 +2,7 @@ The game engine supports multi-touch interactions through an interface class cal
 
 Multi-touch interactions include gestures like pinch zoom or rotate, scale and transform or even scenarios where different users use a mouse each.
 
-The following is an example code snippet that can calculate the average position of all touches on a screen, or alternatively the position of all the computer mice being pressed.
+The following is an example code snippet that calculates the average position of all touches on a scree or the position of all the mouse pointers whose mouse is being pressed when run on a Windows PC.
 
 ```
 #include "BtBase.h"
