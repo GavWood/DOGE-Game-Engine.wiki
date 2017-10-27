@@ -14,7 +14,7 @@
 * [Tutorial : Turn Taking Play](https://github.com/GavWood/DOGE-Game-Engine/wiki/Turn-Taking-Play)
 
 ## Features
-* [Multi-touch Interface Class](https://github.com/GavWood/DOGE-Game-Engine/wiki/Multi-touch Interface Class)
+* [Multi-touch Interface Class](https://github.com/GavWood/DOGE-Game-Engine/wiki/Multi-touch-Interface-Class)
 
 ## Sandboxes
 * [3D-Scene](https://github.com/GavWood/DOGE-Game-Engine/wiki/3D-Scene)
