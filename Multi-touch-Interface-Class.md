@@ -25,9 +25,11 @@ MtVector2 v2AveragePosition = v2SummedPositions / count;
 
 ```
 
-The ShTouch class is designed to make programming touch on a mobile device use the same paradigm as detecting mouse presses on a desktop machine. This isn't completely possible as touches on mobiles cannot be currently hovered. However, touching the screen and pressing a mouse button can be detected using IsPressed or IsHeld event and you can get the position of the touch.
+The ShTouch class is designed to make programming touch on a mobile device use the same paradigm as detecting mouse presses on a desktop machine.
 
-To deal with multiple mouse buttons without introducing a full mouse paradigm, the first mouse button returns a touch at index zero, and the second mouse button returns a touch at index one.
+When run on a mobile device you cannot detect the position of a finger when its not pressed on the screen. However, detecting the screen being touched and a point being selected with the mouse are programmed the same way.
+
+To deal with multiple mouse buttons without introducing a separate mouse class, the first mouse button returns a touch at index zero, and the second mouse button returns a touch at index one.
 
 ------------
 The game engine uses a library called Many Mouse to provide support for more multi-touch on a Windows PC. Many Mouse was written by Ryan C. Gordon and others, and you can read about it here https://icculus.org/manymouse
