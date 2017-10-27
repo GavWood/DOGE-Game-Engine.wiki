@@ -24,6 +24,20 @@ for( BtU32 i=0; i<MaxTouches; i++ )
 MtVector2 v2AveragePosition = v2SummedPositions / count;
 ```
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+-------------
 The game engine uses a library called Many Mouse to provide support for more multi-touch on a Windows PC. Many Mouse was written by Ryan C. Gordon and others, and you can read about it here https://icculus.org/manymouse
 
 
