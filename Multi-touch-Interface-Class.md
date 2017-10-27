@@ -1,4 +1,4 @@
-The game engine supports multi-touch interactions through an interface class called ShTouch. ShTouch enables the game design to experiment with multi-touch across Windows PC and mobile devices.
+The game engine supports multi-touch interactions through an interface class called ShTouch. ShTouch enables the game designer to experiment with multi-touch across Windows PC and mobile devices.
 
 Multi-touch interactions include gestures like pinch zoom or rotate, scale and transform or even scenarios where different users use a mouse each.
 
