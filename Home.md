@@ -1,7 +1,6 @@
 ## DOGE
 
 1. [What is DOGE?](#what-is-doge)
-1. [What can DOGE be used for?](#what-can-doge-be-used-for)
 1. [What are the aims of DOGE?](#what-are-the-aims-of-doge)
 1. [How does DOGE achieve these aims?](#how-does-doge-achieve-these-aims)
 
