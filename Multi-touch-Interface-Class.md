@@ -27,7 +27,7 @@ MtVector2 v2AveragePosition = v2SummedPositions / count;
 
 The ShTouch class is designed to allow the same paradigm to be used when programming touch on a mobile device and responding to mouse presses on a desktop machine.
 
-Since we cannot detect the location of a touch on a mobile device when the screen is not pressed - using the position of the touch on a mobile device will always return the last point touched, whereas on Windows it will return the current position of the mouse pointer.
+Since we cannot detect the location of a touch on a mobile device when the screen is not pressed - using the position of the touch on a mobile device will always return where the screen was touched, whereas on Windows it will return the current position of the mouse pointer.
 
 To deal with multiple mouse buttons without introducing a separate mouse class, the first mouse button returns a touch at index zero, and the second mouse button returns a touch at index one.
 
