@@ -15,7 +15,7 @@ DOGE has current cross platform support for:
 * iPhone
 * OSX
 
-DOGE is published under the [Simplified BSD License](https://github.com/GavWood/DOGE-Game-Engine/blob/master/LICENSE).
+DOGE is published under the [BSD 2-Clause License](https://github.com/GavWood/DOGE-Game-Engine/blob/master/LICENSE).
 
 ### What are the aims of Doge?
 
