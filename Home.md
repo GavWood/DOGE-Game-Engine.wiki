@@ -25,7 +25,7 @@ It was designed with several settings in mind, from fast game prototyping in aca
 
 I'm personally interested in what games look like when we draw upon and remediate traditional forms of play, and the question, what do games look like when the game player themselves starts to embody the rules and we formalise fewer rules in the game logic?
 
-How might we take this thinking and build new co-located party games for the **social living room**, design for **outdoor play** or even think about the role of **AR (Augmented Reality)** in games?
+How might we take this thinking and build new co-located party games for the **social living room**, design for **outdoor play** or even think about different uses for **AR (Augmented Reality)** in games, for example, use these to augment the real world rather than just projecting a game board.
 
 ### How does DOGE achieve these aims?
 
