@@ -22,5 +22,4 @@ e.g. The following config.xml builds the binaries for the murmurations on OSX.
    
   </projects>
 </config>
-
-```
+````
