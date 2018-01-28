@@ -4,8 +4,9 @@ This results in build errors like the following:
 
 error: /Users/localadmin/Documents/DOGE-Game-Engine/3D-Demos/Murmurations/Murmuration/Release/game.OSXz: No such file or directory
 
-In this case, you should compile the packer and build the binaries for the project you are interested in.
-e.g. The following config.xml builds the binaries for the murmurations on OSX.
+In this case, you should compile the packer and build the binaries for the project you are interested in - carefully setting the path to the one on your machine.
+
+e.g. The following config.xml builds the binaries for the murmurations on OSX given a user account: localadmin
 
 ````
 <?xml version="1.0" encoding="utf-8"?>
@@ -17,7 +18,7 @@ e.g. The following config.xml builds the binaries for the murmurations on OSX.
 
        <project>
             <id>1</id>
-            <path>c:\github\DOGE-Game-Engine\3D-Demos\Murmurations\Murmuration\</path>
+            <path>/Users/localadmin/Documents/DOGE-Game-Engine/3D-Demos/Murmurations/Murmuration/</path>
         </project>
    
   </projects>
