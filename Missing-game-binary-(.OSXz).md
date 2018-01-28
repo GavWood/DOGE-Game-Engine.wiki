@@ -1,4 +1,4 @@
-This GitHub does not hold any binaries for the projects. The binaries exist because data is packed off line. This means that builds, deployments, and load times are quick. However, it adds an extra step to the build.
+This GitHub does not hold any binaries for these projects. The binaries exist because in this engine the data is packed off line. This means that builds, deployments, and load times are quick. However, it adds an extra step to the build.
 
 This results in build errors like the following:
 
