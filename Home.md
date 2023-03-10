@@ -7,7 +7,7 @@
 ### What is DOGE?
 
 DOGE is a game engine built to explore games in new contexts with an emphasis on keeping-it-simple.
-The acronym stands for Digital-[Open/Outdoor]-Game-Engine. The O here is flexible.
+The acronym stands for Digital-Open-Game-Engine. The O here is flexible.
 
 DOGE has current cross platform support for:
 
@@ -19,7 +19,7 @@ DOGE is published under the [BSD 2-Clause License](https://github.com/GavWood/DO
 
 ### What are the aims of Doge?
 
-DOGE was packaged together to help game designers explore new game designs - inspired by the games built by http://www.gutefabrik.com/, the [Copenhagen Game Collective ](http://www.copenhagengamecollective.org) and the sadly closed http://gameovenstudios.com/.
+DOGE was packaged together to help game designers explore new game designs - inspired by the games built by http://www.gutefabrik.com/, the [Copenhagen Game Collective ](http://www.copenhagengamecollective.org) and http://gameovenstudios.com.
 
 It was designed with several settings in mind, from fast game prototyping in academic research, to help game designers learn and experiment with code, and to provide a reliable game engine for use at game jams. The rationale is further detailed [here](https://github.com/GavWood/DOGE-Game-Engine/wiki/Goals-and-Aims).
 
@@ -35,4 +35,4 @@ The game engine does not use a visual scene editor or equivalent environment. In
 
 The tutorials create card based games that facilitate co-located play between players. These tutorials are based on the 2D rendering of simple cards and supply configurations for shared play with different peer-to-peer configurations.
 
-Additionally, there are a set of sandboxes that include a 3D scene demo with AR, a simulation of a starling murmuration, and a work in progress project that links with Thomas Perl's PS Move API.
+Additionally, there are a set of sandboxes that include a 3D scene demo with AR, a simulation of a starling murmuration, and a project that links with Thomas Perl's PS Move API.
